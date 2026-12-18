@@ -1,4 +1,6 @@
-# 👋 Salut, moi c’est SAMIR ELAISSI
+# 👋 Bonjour, je suis SAMIR ELAISSI
+
+Étudiant en 2ᵉ année de génie informatique à l’EST de Meknès.
 
 Je m’intéresse à la programmation, au développement web, aux bases de données et au machine learning.
 
